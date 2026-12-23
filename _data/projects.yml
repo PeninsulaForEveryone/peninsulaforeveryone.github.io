@@ -1,5 +1,11 @@
 # Each entry renders as a card on the home page, newest first.
 # image: a 1200×750 (16:10) screenshot in assets/img/projects/.
+- title: How Many Teachers to Buy a Home?
+  url: https://peninsulaforeveryone.github.io/how-many-teachers-to-buy-housing/
+  repo: https://github.com/PeninsulaForEveryone/how-many-teachers-to-buy-housing
+  image: /assets/img/projects/how-many-teachers-to-buy-housing.jpg
+  description: How many new teachers' salaries it takes to buy a house or condo in each city, and how much residential land allowed only houses in 2020.
+
 - title: What Your Location Costs
   url: https://peninsulaforeveryone.github.io/housing-transportation-costs/
   repo: https://github.com/PeninsulaForEveryone/housing-transportation-costs

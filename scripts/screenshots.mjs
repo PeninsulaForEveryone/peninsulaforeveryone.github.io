@@ -20,6 +20,11 @@ const CHROME = process.env.CHROME_PATH
 
 const BASE = 'https://peninsulaforeveryone.github.io';
 const PROJECTS = {
+  'how-many-teachers-to-buy-housing': {
+    url: `${BASE}/how-many-teachers-to-buy-housing/`,
+    layout: 'contain',
+    shots: [{ selector: '#rows', clip: { x: 0, y: 0, width: 828, height: 509 } }], // header and first 14 rows
+  },
   'housing-transportation-costs': {
     url: `${BASE}/housing-transportation-costs/`,
     layout: 'split',
